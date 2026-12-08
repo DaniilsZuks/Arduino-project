@@ -73,13 +73,4 @@ LDR percentage = raw / 1023 * 100.
 Joystick: each axis also reads 0 to 1023 with the centre near 512. Pushing
 further than 512 plus or minus the sensitivity counts as a direction.
 
-## Process and reflection
-Plan:
-What happened:
-Biggest problem and solution:
-What I would do differently:
 
-## Sources and tools used
-* Arduino reference, LiquidCrystal examples, Node-RED documentation
-* Claude (AI assistant) for planning and debugging
-* (add anything else you used)

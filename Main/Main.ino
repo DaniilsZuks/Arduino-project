@@ -31,7 +31,31 @@ unsigned long showTime = 600;  // ms each arrow is shown (V command)
 int joyThreshold = 250;        // distance from centre 512 (H command)
 int darkLevel = 300;           // raw LDR below this mutes the sound (D command)
 
-// ---------- Game state ----------
+//Game state
 enum State { IDLE, SHOW, PLAY, OVER };
 const char STATE_CHARS[] = {'I', 'S', 'P', 'O'};
-S
+
+// Sensor values 
+int ldrValue = 0;
+bool tilted = false;
+bool wasTilted = false;
+
+String inputLine = "";
+
+// Inputs 
+void readSensors() {
+  ldrValue = analogRead(PIN_LDR);
+  wasTilted = tilted;
+  tilted = (digitalRead(PIN_TILT) == LOW);  // flip if your switch works the other way
+}
+
+// Returns -1 for centre, 0 up, 1 down, 2 left, 3 right
+int readDirection() {
+  int dx = analogRead(PIN_JOY_X) - 512;
+  int dy = analogRead(PIN_JOY_Y) - 512;
+  if (abs(dx) < joyThreshold || abs(dy) < joyThreshold) return -1;
+  if (abs(dx) > abs(dy)) return (dx > 0) ? 3 : 2;
+  return (dy > 0) ? 1 : 0;  // swap 0 and 1 if up and down feel reversed
+}
+
+//Outputs 

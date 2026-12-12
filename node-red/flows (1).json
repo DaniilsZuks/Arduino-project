@@ -1,0 +1,51 @@
+[
+    {
+        "id": "ef50e2ff56d3fb7e",
+        "type": "ui_text",
+        "z": "f1feaa908c62aa51",
+        "group": "daee1595f6a7b7a7",
+        "order": 7,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Mode",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 650,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "daee1595f6a7b7a7",
+        "type": "ui_group",
+        "name": "Light Stats",
+        "tab": "a888bad0186e576b",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "a888bad0186e576b",
+        "type": "ui_tab",
+        "name": "play",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "8ef487a09f4dbc62",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6"
+        }
+    }
+]

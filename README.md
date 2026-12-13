@@ -157,6 +157,6 @@ and write these notes while building instead of at the end.
 2. https://www.youtube.com/watch?v=s_-nIgo71_w&t=238s
 3. https://www.youtube.com/watch?v=9z5FsTzYWE4&t=579s
 4. https://www.youtube.com/watch?v=ryEFNy1E_LU&list=PLogiUurtMYtQMeN9qhBmYJJHxI9gOcwBT
-*Links to Reddit posts:
+* Links to Reddit posts:
 1. https://www.reddit.com/r/arduino/comments/1ad9uok/i_need_help_with_the_joystick_code/
 2. https://www.reddit.com/r/arduino/wiki/faq/#wiki_why_is_my_lcd_displaying_black_squares_or_nothing_at_all.3F
